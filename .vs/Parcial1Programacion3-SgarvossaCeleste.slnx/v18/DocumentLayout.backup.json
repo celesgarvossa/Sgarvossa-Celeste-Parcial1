@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\views\\tipovehiculo\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\views\\tipovehiculo\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\views\\tipovehiculo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\views\\tipovehiculo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\views\\tipovehiculo\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\views\\tipovehiculo\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\views\\tipovehiculo\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\views\\tipovehiculo\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\views\\tipovehiculo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\views\\tipovehiculo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\views\\vehiculo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\views\\vehiculo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Controllers\\VehiculoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Parcial1Programacion3-SgarvossaCeleste\\Controllers\\VehiculoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\views\\vehiculo\\porvehiculo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\views\\vehiculo\\porvehiculo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Controllers\\TipoVehiculoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Parcial1Programacion3-SgarvossaCeleste\\Controllers\\TipoVehiculoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\datos\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\datos\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|c:\\users\\administrator\\source\\repos\\parcial1programacion3-sgarvossaceleste\\parcial1programacion3-sgarvossaceleste\\models\\tipovehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE729488-5B60-4EC2-92A3-FEA560CAAF8D}|Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste.csproj|solutionrelative:parcial1programacion3-sgarvossaceleste\\models\\tipovehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Create.cshtml",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Create.cshtml",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:40:55.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Delete.cshtml",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Delete.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwBUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:39:48.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Details.cshtml",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Details.cshtml",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:39:01.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Edit.cshtml",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Edit.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:37:59.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Index.cshtml",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Index.cshtml",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Views\\TipoVehiculo\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:34:52.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\Vehiculo\\Index.cshtml",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Views\\Vehiculo\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\Vehiculo\\Index.cshtml",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Views\\Vehiculo\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T23:19:26.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PorVehiculo.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\Vehiculo\\PorVehiculo.cshtml",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Views\\Vehiculo\\PorVehiculo.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Views\\Vehiculo\\PorVehiculo.cshtml",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Views\\Vehiculo\\PorVehiculo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T22:54:27.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Program.cs",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Program.cs",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:24:55.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TipoVehiculoController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Controllers\\TipoVehiculoController.cs",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Controllers\\TipoVehiculoController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Controllers\\TipoVehiculoController.cs",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Controllers\\TipoVehiculoController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:42:34.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VehiculoController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Controllers\\VehiculoController.cs",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Controllers\\VehiculoController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Controllers\\VehiculoController.cs",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Controllers\\VehiculoController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAqwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:41:22.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Models\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Models\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Models\\Vehiculo.cs",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Models\\Vehiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:13:42.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Datos\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Datos\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Datos\\AppDbContext.cs",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Datos\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:26:03.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\appsettings.json",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\appsettings.json",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T22:24:06.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TipoVehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Models\\TipoVehiculo.cs",
+              "RelativeDocumentMoniker": "Parcial1Programacion3-SgarvossaCeleste\\Models\\TipoVehiculo.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Parcial1Programacion3-SgarvossaCeleste\\Parcial1Programacion3-SgarvossaCeleste\\Models\\TipoVehiculo.cs",
+              "RelativeToolTip": "Parcial1Programacion3-SgarvossaCeleste\\Models\\TipoVehiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:14:26.358Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

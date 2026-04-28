@@ -1,0 +1,49 @@
+﻿@model Parcial1Programacion3_SgarvossaCeleste.Models.Vehiculo
+
+@{
+    ViewData["Title"] = "Delete";
+}
+<style>
+    body {
+        background-color: lightgoldenrodyellow;
+        color: black;
+        font-family: 'Bookman Old Style';
+        font-size: 20px;
+        line-height: 1.6;
+    }
+</style>
+
+<h1>Eliminar</h1>
+
+<h3 style ="color: #c62828;">¿Estás seguro que querés eliminar este vehículo?</h3>
+<p>Estás a punto de borrar a <strong>@Model.patente</strong>. Esta acción no se puede deshacer.</p>
+<div>
+    <h4>Vehiculo</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.anio)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.anio)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.nombreDuenio)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.nombreDuenio)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.TipoVehiculo)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.TipoVehiculo.Descripcion)
+        </dd>
+    </dl>
+    
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="patente" />
+        <input type="submit" value="Delete" class="btn btn-danger" /> |
+        <a asp-action="Index">Volver a la lista</a>
+    </form>
+    </div>

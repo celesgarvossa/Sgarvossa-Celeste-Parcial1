@@ -1,0 +1,49 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+}
+<style>
+    body {
+        background-color: lightgray;
+        color: black;
+        font-family: 'Franklin Gothic';
+        font-size: 20px;
+        line-height: 1.6;
+    }
+</style>
+
+<h1>Indice por Vehiculo</h1>
+
+
+<table style="background-color: lightgray; color: midnightblue" ;table class="align-middle">
+    <thead>
+        
+        <tr class="table";">
+           
+            <th>
+               Tipo Vehiculo
+            </th>
+           
+            <th>
+               Cantidad
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in ViewBag.Lista)
+        {
+            <tr>
+                
+                <td>
+                   @item.TipoVehiculo
+                </td>
+               
+                <td>
+                    @item.Cantidad
+                </td>
+               
+            </tr>
+        }
+    </tbody>
+</table>

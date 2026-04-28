@@ -1,0 +1,57 @@
+﻿@model Parcial1Programacion3_SgarvossaCeleste.Models.Vehiculo
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<style>
+    body {
+        background-color: lightgoldenrodyellow;
+        color: black;
+        font-family: 'Bookman Old Style';
+        font-size: 20px;
+        line-height: 1.6;
+    }
+</style>
+
+<h1>Crear</h1>
+
+<h4>Vehiculo</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="patente" class="control-label"></label>
+                <input asp-for="patente" class="form-control" />
+                <span asp-validation-for="patente" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="anio" class="control-label"></label>
+                <input asp-for="anio" class="form-control" />
+                <span asp-validation-for="anio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="nombreDuenio" class="control-label"></label>
+                <input asp-for="nombreDuenio" class="form-control" />
+                <span asp-validation-for="nombreDuenio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="tipoVehiculoId" class="control-label"></label>
+                <select asp-for="tipoVehiculoId" class ="form-control" asp-items="ViewBag.tipoVehiculoId"></select>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Volver a la lista</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
